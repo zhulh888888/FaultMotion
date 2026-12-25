@@ -60,6 +60,12 @@ SHA-256 of the data archive: `7f9311608a048c4b9768da92b9f4b42671d8612e6d76df5641
 
 See [Reproduction and checks](docs/REPRODUCE.md) for signed displacements and loading times. To restore the demo, move the entire `resources` folder out of `src`.
 
+## Cite FaultMotion
+
+Xu, L., Zhu, L., Jin, C., Wu, J., Tong, C., & Xie, L. (2026). *FaultMotion: A MATLAB-based application for generating fault displacement and ground motion time histories for fault-crossing structures* (Version 1.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25631739](https://doi.org/10.5281/zenodo.25631739)
+
+The DOI identifies the archived v1.0 source code. The [89-record database](https://github.com/zhulh888888/FaultMotion/releases/tag/v1.0) is distributed separately. See [CITATION.cff](CITATION.cff) for machine-readable citation metadata.
+
 ## Source and documentation
 
 - [User guide](docs/USER_GUIDE.md) covers inputs, outputs, data format and troubleshooting.
