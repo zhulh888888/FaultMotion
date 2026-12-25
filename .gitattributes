@@ -1,0 +1,7 @@
+*.mlapp binary
+*.mat binary
+*.xlsx binary
+*.png binary
+*.m -text
+src/review/FaultMotion.m.txt -text
+*.md text eol=lf

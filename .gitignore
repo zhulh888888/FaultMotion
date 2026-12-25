@@ -1,0 +1,23 @@
+# Separate full data pack and generated artifacts
+/src/resources/
+*.zip
+*.exe
+*.asv
+*.autosave
+*.m~
+*.mex*
+slprj/
+codegen/
+.DS_Store
+Thumbs.db
+~$*
+/src/Simultaneous-*/
+/src/Fault-First-*/
+/results/
+/outputs/
+*.mat
+!src/EMS_ChiChi88_matfile/SYN01.mat
+!src/EMS_ChiChi88_matfile/SYN02.mat
+!src/EMS_ChiChi88_matfile/SYN03.mat
+*.xlsx
+!src/GMPD_flatfile_Software.xlsx
