@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: If you use FaultMotion in your research, please cite this software release.
+type: software
+title: 'FaultMotion: A MATLAB-based application for generating fault displacement and ground
+  motion time histories for fault-crossing structures'
+authors:
+- family-names: Xu
+  given-names: Longjun
+  affiliation: Jianghan University
+- family-names: Zhu
+  given-names: Laiheng
+  affiliation: Jianghan University
+- family-names: Jin
+  given-names: Chaoyue
+  affiliation: Huazhong University of Science and Technology
+- family-names: Wu
+  given-names: Jianping
+  affiliation: China Academy of Building Research
+- family-names: Tong
+  given-names: Chenfei
+  affiliation: Jianghan University
+- family-names: Xie
+  given-names: Lili
+  affiliation: Jianghan University and Institute of Engineering Mechanics, China Earthquake
+    Administration
+version: '1.0'
+date-released: '2026-12-25'
+license: GPL-3.0-only
+repository-code: https://github.com/zhulh888888/FaultMotion
+commit: 213aac123a663c4fbeab052f4006c1c913d572f5
+url: https://github.com/zhulh888888/FaultMotion/releases/tag/v1.0
+abstract: FaultMotion is a MATLAB App Designer application for preparing loading histories for
+  structures crossing active faults. It generates creep and stick-slip histories, selects and
+  scales near-fault records by peak ground acceleration and residual displacement, and constructs
+  simultaneous or fault-first loading histories. The source archive includes three synthetic
+  test records. The 89 processed ground motion records for the paper are available separately
+  from the GitHub v1.0 release.
+keywords:
+- MATLAB
+- fault displacement
+- ground motion
+- earthquake engineering
+- near-fault records
+- time histories
+- fault creep
+- stick-slip
