@@ -75,4 +75,8 @@ The DOI identifies the archived v1.0 source code. The [89-record database](https
 - [Synthetic data generator](examples/makeSyntheticData.m) recreates the small input set.
 - [Third-party material](THIRD_PARTY.md) distinguishes software, visual assets and data.
 
-Please report the MATLAB release, tab, parameters, record ID and exact error message when reporting a problem. Avoid uploading restricted or personal data with a report.
+## Support
+
+For questions or technical support, email [211960234@qq.com](mailto:211960234@qq.com).
+
+When reporting a problem, include your MATLAB release, operating system, app tab, input parameters, record ID (if applicable), and the exact error message. Do not include personal or restricted data.
